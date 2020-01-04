@@ -1,2 +1,2 @@
-Troubleshooting:
-* [Strips Comfort & Drip](Strips-Comfort-Drip-Troubleshooting)
+### Troubleshooting:
+[Strips Comfort & Drip](Strips-Comfort-Drip-Troubleshooting)
