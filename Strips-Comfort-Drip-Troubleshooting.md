@@ -1,5 +1,3 @@
-# Strips Comfort/Drip Troubleshooting
-
 Troubleshooting tips and tricks for Strips Comfort and Strips Drip are gathered here.
 
 ## General
