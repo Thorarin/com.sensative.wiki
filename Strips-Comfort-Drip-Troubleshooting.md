@@ -18,7 +18,7 @@ You can turn the alarms off manually by accessing the _**Maintenance**_ menu for
 
 There could be a reception issue from where the Strips sensor is. Try testing the device closer to Homey, or install a Z-Wave device that supports routing in a good location to extend Homey's range.
 
-You can turn the water alarm off manually by accessing the _**Maintenance**_ menu for the device, using the _**Reset heat alarm**_ action.
+You can turn the heat alarm off manually by accessing the _**Maintenance**_ menu for the device, using the _**Reset heat alarm**_ action.
 
 ## Humidity & Water Alarm
 
